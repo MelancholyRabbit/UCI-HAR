@@ -1,0 +1,14 @@
+{
+  "strong_pairs": 2281,
+  "all_pairs": 157080,
+  "cross_pairs": 73428,
+  "strong_cross_pairs": 224,
+  "selected": 287,
+  "selected_max_corr": 0.9497006773570198,
+  "pca_dims": {
+    "80": 26,
+    "90": 63,
+    "95": 102,
+    "99": 179
+  }
+}

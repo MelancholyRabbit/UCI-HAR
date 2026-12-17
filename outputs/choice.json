@@ -1,0 +1,6 @@
+{
+  "criterion": "max mean macro F1 over five GroupKFold splits, full features",
+  "model": "logit",
+  "seed": 2026,
+  "cv_f1": 0.9340150837098191
+}

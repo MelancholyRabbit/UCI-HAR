@@ -1,0 +1,12 @@
+{
+  "runs": 2,
+  "command": "python run_all.py --jobs 5",
+  "identical_sha256": {
+    "outputs/tables/models.csv": "4bd88789cfb248cee6b3a9f0347cb888104cc1af0374efdef559ee14ba90ff74",
+    "outputs/tables/ablations.csv": "312d2d20988348c90f91a552cd48a8259d2525a36e91fd40dca151af883bb779",
+    "outputs/tables/test_predictions.csv": "8840bb17e921c12598335c871b8296facd800cb00c0fcfcbee62709abd70ad0d",
+    "outputs/tables/oof_predictions.csv": "cae9edf956e3485bfd442a8c99356fb8aa6ada7844f91edf5fdcd7f65fcef3ce",
+    "outputs/tables/paired_differences.csv": "45751a7a2b36407883a0e051d14b49092a628528d1d0340761e4eb3acda35e6d",
+    "outputs/tables/signal_summary.csv": "651e84cce12ff8e0c471cecbf0ba6b6a8903f173ba9afdd207a845554d1776f1"
+  }
+}

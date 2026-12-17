@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "folds": 5,
+  "configurations": 24,
+  "cv_scores": 120,
+  "confusion_matrices": 48,
+  "saved_models": 5,
+  "test_rows": 2947,
+  "train_rows": 7352,
+  "selected": "logit"
+}
